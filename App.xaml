@@ -1,0 +1,12 @@
+﻿<Application x:Class="MovieOption.App"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             Startup="Application_Startup">
+    <Application.Resources>
+        <sys:String x:Key="TMDBBaseUrl">https://api.themoviedb.org/3</sys:String>
+        <sys:String x:Key="TMDBAPIKey">310e0af9abcf1a72970ce71021470721</sys:String>
+        <sys:String x:Key="TMDBImageBaseUrl">https://image.tmdb.org/t/p/w500</sys:String>
+        <sys:Int32 x:Key="TMDBApiTimeout">10</sys:Int32>
+    </Application.Resources>
+</Application>
