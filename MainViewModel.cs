@@ -17,6 +17,8 @@ namespace MovieOption
         private bool _isLoading;
         private string _searchQuery;
         public RelayCommand<Movie> AddReviewCommand { get; }
+
+        //wow ril iznen
         public MainViewModel(ITMDBService tmdbService)
         {
             _tmdbService = tmdbService;
